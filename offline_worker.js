@@ -2,7 +2,7 @@
 
 // Made by tool/publish_web.py. Every file of the app is saved at the first
 // visit, and later visits never need a connection.
-const CACHE = 'deco-planner-a7b20d3429a1';
+const CACHE = 'deco-planner-15d7459690c8';
 const FILES = [
   "assets/AssetManifest.bin",
   "assets/AssetManifest.bin.json",
