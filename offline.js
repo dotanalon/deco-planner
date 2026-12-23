@@ -21,8 +21,8 @@
   const isNew = !navigator.serviceWorker.controller;
   const needsHomeScreen = isApple && !isApp;
   if (needsHomeScreen) {
-    say('To install: tap Share (it can be in the ... menu), then Add to Home ' +
-        'Screen. Then open Deco Planner from the Home Screen while online.');
+    say('To install: tap Share (it can be in the menu next to the address), ' +
+        'then View More and Add to Home Screen. Then open Deco Planner from the Home Screen while online.');
   } else if (isNew) {
     say('Saving the app on this device. Keep the app open.');
   }

@@ -21,9 +21,15 @@
       background: #103460; color: #fff; text-align: left;
       font: 16px/1.4 -apple-system, system-ui, sans-serif;
     }
+    #loading {
+      position: fixed; inset: 40% 0 auto; text-align: center;
+      font: 18px -apple-system, system-ui, sans-serif; color: #103460;
+    }
   </style>
 </head>
 <body>
+  <!-- The app draws over this text. -->
+  <div id="loading">Loading Deco Planner...</div>
   <button id="offline" hidden></button>
   <script src="offline.js"></script>
   <script src="flutter_bootstrap.js" async></script>
